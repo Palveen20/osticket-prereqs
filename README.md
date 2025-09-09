@@ -3,12 +3,8 @@
 </p>
 
 <h1>osTicket - Prerequisites and Installation</h1>
-This tutorial outlines the prerequisites and installation of the open-source help desk ticketing system osTicket.<br />
-
-
-<h2>Video Demonstration</h2>
-
-- ### [YouTube: How To Install osTicket with Prerequisites](https://youtu.be/YIe4odQI5Wk?si=tG8oVeSK68Dl9j4F)
+osTicket is an open-source help desk system that allows IT teams to manage incidents, service requests, and customer inquiries through a centralized ticketing system.
+This project focuses on installing osTicket in a Windows environment and preparing it for basic IT Help Desk operations.<br />
 
 <h2>Environments and Technologies Used</h2>
 
@@ -22,12 +18,21 @@ This tutorial outlines the prerequisites and installation of the open-source hel
 
 <h2>List of Prerequisites</h2>
 
-- IIS
-- PHP Manager
-- VC_redistx86
-- MySQL 5.5.62
-- Rewrite Module
-- Heidi SQL
+Operating System: Windows 10/11 or Windows Server 2019/2022
+
+Web Server: IIS (Internet Information Services)
+
+PHP: Compatible version (7.4.x is commonly used for osTicket 1.15+)
+
+Database: MySQL or MariaDB
+
+Additional Tools:
+
+PHP Manager for IIS
+
+Rewrite Module for IIS
+
+HeidiSQL or MySQL Workbench (for database management)
 
 <h2>Installation Steps</h2>
 <h2>Setting up osTicket in Azure VM</h2>
