@@ -62,12 +62,6 @@ HeidiSQL or MySQL Workbench (for database management)
 <p>
  - Use the VM’s public IP address to connect via Remote Desktop Connection (RDP).
 </p>
-<br />
-
-<p>
-<img <img width="449" height="558" alt="login for rdp" src="https://github.com/user-attachments/assets/287916b9-f9c2-4c77-99a6-99e7d912ca61"/>
-/>
-</p>
 <p>
 - Log in using the credentials you created during VM setup.
 </p>
