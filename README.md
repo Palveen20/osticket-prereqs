@@ -35,11 +35,11 @@ Rewrite Module for IIS
 HeidiSQL or MySQL Workbench (for database management)
 
 <h2>Installation Steps</h2>
-<h2>Setting up osTicket in Azure VM</h2>
+<h2>Provision the Azure Virtual Machine</h2>
 
 1. <strong>Create Virtual Machine in Azure:</strong>
-- <strong>Log into Azure Portal</strong>
-- <strong>Create a new VM with Windows Server.</strong>
+- <strong>Sign into Azure Portal</strong>
+- <strong>Create a Windows Server VM.</strong>
 
 <img width="2048" height="635" alt="azure_portal_osticket_vm_row_highlighted_v2" src="https://github.com/user-attachments/assets/318c88c3-0ade-407f-af3a-d08402ff3c63"/>
 
@@ -60,28 +60,25 @@ HeidiSQL or MySQL Workbench (for database management)
 
 </p>
 <p>
- - Use the VM’s public IP address to connect via Remote Desktop Connection (RDP).
-</p>
-<p>
-- Log in using the credentials you created during VM setup.
+ -Once deployment finishes, connect using Remote Desktop (RDP) with the VM’s public IP and the credentials you set during creation.
 </p>
 <br />
 
 
 
 
-<strong>2. Download the osTciket-installation-Files.zip</strong>
+<strong>2. Prepare Installation Files </strong>
 <p>
   <img <img width="794" height="419" alt="unzip" src="https://github.com/user-attachments/assets/e9ee5a8d-0190-4fad-a7bc-8a8c7429f50b"/>
  />
 </p>
 <p>
-- Inside your VM download the https://drive.google.com/uc?export=download&id=1b3RBkXTLNGXbibeMuAynkfzdBC1NnqaD and unzip it onto your desktop. We will use the files to download osTicket.
+- Inside your VM download the osTicket-installation.zip https://drive.google.com/uc?export=download&id=1b3RBkXTLNGXbibeMuAynkfzdBC1NnqaD and extract the contents to your Desktop. These files contain everything needed for the setup.
 </p>
 <br />
 
 
-<strong> 3. Enable ISS with CGI </strong>
+<strong> 3. Configure IIS and PHP Prerequisites </strong>
 <p>
   <img <img width="826" height="438" alt="Screenshot 2025-08-29 102918" src="https://github.com/user-attachments/assets/595ea493-840c-4862-93c9-34da303a275c"/>
 />
@@ -93,7 +90,9 @@ HeidiSQL or MySQL Workbench (for database management)
 
 
 
-- <strong> Enable (internet information services) World Wide Web Services > Application Development Features > enable CGI </strong>
+- <strong> Enable:
+Internet Information Services
+Under World Wide Web Services > Application Development Features, check CGI. </strong>
 <p>
   <img <img width="417" height="723" alt="Screenshot 2025-08-29 102947" src="https://github.com/user-attachments/assets/fc1d6183-6fe3-4139-840a-a67a1f438e60"/>
  />
@@ -103,7 +102,7 @@ HeidiSQL or MySQL Workbench (for database management)
 <br />
 
 
-<strong> 4. Download and Install PHP manager from the osTicket-installation-Files </strong>
+<strong> 4. Install Required Components (from the installation files): </strong>
 <p>
   <img <img width="507" height="415" alt="Screenshot 2025-08-29 103007" src="https://github.com/user-attachments/assets/a497235c-5fa6-46b8-b5b3-8f66cb37456a"/>
  />
@@ -379,7 +378,7 @@ HeidiSQL or MySQL Workbench (for database management)
   <img <img width="732" height="575" alt="Screenshot 2025-08-29 103614" src="https://github.com/user-attachments/assets/e6123fbc-ae2d-4251-a943-f2f810cdc506" />
 </p>
 <p>
- - Congrats! You just installed osTicket!
+ - Congratulations — osTicket is successfully installed on your Azure VM!
 </p>
 <br />
 
